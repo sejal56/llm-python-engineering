@@ -4,3 +4,4 @@ Python projects covering LLM APIs, structured outputs, tool calling, streaming, 
 ## Projects
 
 - [structured-output-extraction](structured-output-extraction/) - Python pipeline that extracts schema-validated JSON from LLM replies, with tolerant parsing and repair retries (local fake LLM).
+- [tool-calling-agent](tool-calling-agent/) - Python LLM agent loop that validates and executes tool calls, returns errors to the model and enforces step limits (local fake LLM).
